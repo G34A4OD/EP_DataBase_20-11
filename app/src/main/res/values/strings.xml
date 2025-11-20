@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">MiAppProductos</string>
+    <string name="titulo_gestion_productos">Gestión de Productos</string>
+
+    <string name="hint_nombre_producto">Nombre Empresa</string>
+    <string name="hint_Nombre">Nombre</string>
+    <string name="hint_telefono">Telefono</string>
+    <string name="hint_Domicilio">Domicilio</string>
+    <string name="hint_Observaciones">Observaciones</string>
+    <string name="hint_Contacto">Contacto</string>
+    <string name="hint_Abreviatura">Abreviatura</string>
+
+
+    <string name="btn_agregar_producto">Agregar Producto</string>
+    <string name="descripcion_icono_app">Icono de la aplicación</string>
+</resources>
